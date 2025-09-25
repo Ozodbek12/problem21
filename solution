@@ -1,0 +1,20 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int a, b;
+    
+    cin >> a >> b;
+
+    int cond1 = ((a + b) > 30) && ((a * b) > 30);
+    
+    int cond2 = ((a + (b - 10)) > 30) || ((a * (b - 10)) > 30);
+    
+    int cond3 = (a > 30) || (b > 30);
+
+
+
+    cout << cond1 << " " << cond2 << " " << cond3 << endl;
+
+    return 0;
+}
